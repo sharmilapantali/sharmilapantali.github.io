@@ -7,35 +7,32 @@
 <meta name="description" content="Explore Sharmila Pantala’s projects in generative AI, computer vision and full-stack development at Malla Reddy University, Hyderabad.">
 <style>
 *{box-sizing:border-box}
-:root{--ink:#29182f;--accent:#833569;--line:#dcd1dc;--light:#f8f4fb;--lav:#e6d5f6}
+:root{--ink:#12243b;--accent:#10588b;--line:#d2dde7;--light:#f5f8fb;--lav:#b9ddfa}
 body{margin:0;background:var(--light);color:var(--ink);font:1.08rem/1.65 'Segoe UI',Arial,sans-serif}
 .wrap{width:min(1140px,88%);margin:auto}
 a{color:inherit;text-underline-offset:.28em;text-decoration-thickness:1px}
 a:hover{color:var(--accent);text-decoration-thickness:2px}
-a:focus-visible{outline:3px solid #af65e2;outline-offset:5px}
+a:focus-visible{outline:3px solid #2866ac;outline-offset:5px}
 header,nav,.links,.row,footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.4rem}
 header{padding:1.4rem 0;border-bottom:1px solid var(--line)}
 nav{gap:clamp(1rem,3vw,3rem)}
 nav a,.btn,header>a,.links a{font-weight:600;font-size:.96rem;text-decoration:none}
-header>a{display:flex;align-items:center;gap:.6rem;font:600 1.25rem Georgia,serif;letter-spacing:-.04em}
-.logo{width:32px;height:32px;color:var(--accent)}
+header>a{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.22rem;letter-spacing:-.04em}
 nav a:hover,.links a:not(.btn){text-decoration:underline}
 .hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:6%;padding:clamp(3rem,6vw,5rem) 0}
-h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.02;letter-spacing:-.05em;margin:0}
-h1{font-size:clamp(4rem,8.8vw,7.7rem);line-height:.94;margin:1.4rem 0 1.7rem}
-h1 i{color:var(--accent);display:block}
+h1,h2,h3{font-weight:650;line-height:1.02;letter-spacing:-.05em;margin:0}
+h1{font-size:clamp(3rem,7.2vw,6.3rem);line-height:.94;margin:1.4rem 0 1.7rem}
+h1 span{color:var(--accent);display:block}
 small,.stack{font-size:.88rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent)}
-p{max-width:49ch;color:#53495a}
+p{max-width:49ch;color:#405368}
 .hero p{font-size:clamp(1rem,1.5vw,1.2rem)}
 .links{justify-content:flex-start;flex-wrap:wrap;gap:.9rem 1.6rem}
 .hero .links{margin-top:2rem}
-.btn{border-radius:2rem;display:inline-block;padding:.83rem 1.5rem;background:var(--ink);color:white}
+.btn{border-radius:.35rem;display:inline-block;padding:.83rem 1.5rem;background:var(--ink);color:white}
 .btn:hover{background:var(--accent);color:white}
-.portrait{position:relative;width:90%;justify-self:center;aspect-ratio:4/5}
-.portrait:before{content:"";position:absolute;inset:0;background:var(--lav);border-radius:50% 50% 1rem 1rem / 40% 40% 1rem 1rem;transform:rotate(7deg)}
-.frame{position:absolute;inset:0;overflow:hidden;border-radius:50% 50% 1rem 1rem / 40% 40% 1rem 1rem}
+.portrait{position:relative;width:80%;justify-self:center;aspect-ratio:4/5}
+.frame{position:absolute;inset:0;overflow:hidden;border-radius:.75rem}
 .frame img{width:174%;max-width:none;position:absolute;top:-74%;left:-46%}
-.bloom{position:absolute;width:27%;height:auto;left:-12%;bottom:6%;color:#ebc6ef;transform:rotate(12deg)}
 .work{background:white;padding:4.5rem 0}
 h2{font-size:clamp(2.6rem,5vw,4rem);margin-bottom:2rem}
 article{padding:2.4rem 0;border-top:1px solid var(--line);display:grid;grid-template-columns:39% 1fr;gap:5%}
@@ -45,6 +42,11 @@ article p{margin:0 0 1rem;max-width:63ch}
 article .links a{color:var(--accent)}
 article .links a:hover{color:var(--ink)}
 #education{padding:4.5rem 0}
+#skills{padding-top:4.5rem}
+#skills dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:2rem}
+#skills dl div{border-top:2px solid var(--accent);padding-top:1rem}
+#skills dt{font-weight:650;font-size:1.15rem}
+#skills dd{margin:.4rem 0 0;color:#405368}
 .row{border-top:1px solid var(--line);padding:1.4rem 0}
 .row p{margin:0;max-width:none}
 .row b{font-size:1.14rem;display:block;color:var(--ink)}
@@ -55,13 +57,16 @@ footer h2{margin-bottom:1rem}
 footer .links{gap:1.5rem}
 footer a{overflow-wrap:anywhere}
 @media(max-width:760px){
-header>a span{display:none}
+#skills{padding-top:3rem}
+#skills dl{grid-template-columns:1fr;gap:1.2rem}
+header.wrap{flex-direction:column;align-items:flex-start;gap:.8rem}
+nav{width:100%;gap:.35rem}
 nav a{font-size:.88rem}
 .hero{grid-template-columns:1fr;gap:2rem;padding:2rem 0 3rem}
 .portrait{grid-row:1;width:min(65%,270px);aspect-ratio:1/1}
 .frame img{top:-98%}
 h1{font-size:clamp(3rem,12vw,5rem);margin:.8rem 0 1rem}
-h1 i{display:inline}
+h1 span{display:inline}
 .hero .links{margin-top:1.4rem}
 .links{gap:.8rem 1.1rem}
 .btn{padding:.75rem 1.1rem}
@@ -73,18 +78,18 @@ small{font-size:.8rem}
 </style>
 </head>
 <body id="top">
-<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="flower" fill="currentColor"><ellipse id="leaf" cx="50" cy="50" rx="12" ry="48"/><use href="#leaf" transform="rotate(30 50 50)"/><use href="#leaf" transform="rotate(60 50 50)"/><use href="#leaf" transform="rotate(90 50 50)"/><use href="#leaf" transform="rotate(120 50 50)"/><use href="#leaf" transform="rotate(150 50 50)"/><circle cx="50" cy="50" r="10" fill="#ffbd60"/></g></defs></svg>
+
 <header class="wrap">
-<a href="#top" aria-label="Sharmila Pantala, back to top"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><use href="#flower"/></svg><span>Sharmila Pantala</span></a>
-<nav><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<a href="#top" aria-label="Sharmila Pantala, back to top"><span>Sharmila Pantala</span></a>
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
 </header>
 <main>
 <section class="hero wrap">
 <div><small>AI &amp; ML student · Hyderabad</small>
-<h1>Sharmila <i>Pantala</i></h1>
+<h1>Sharmila <span>Pantala</span></h1>
 <p>I’m a third-year B.Tech student at Malla Reddy University. I build web applications and explore how generative models can help people understand code and expand small image collections.</p>
 <div class="links"><a class="btn" href="#projects">Explore my work</a><a href="Sharmila-Pantala-Resume.pdf" download>Download résumé (PDF)</a></div></div>
-<div class="portrait"><div class="frame"><img src="sharmila.jpeg" alt="Sharmila Pantala outdoors"></div><svg class="bloom" viewBox="0 0 100 100" aria-hidden="true"><use href="#flower"/></svg></div>
+<div class="portrait"><div class="frame"><img src="sharmila.jpeg" alt="Sharmila Pantala outdoors"></div></div>
 </section>
 <section class="work" id="projects"><div class="wrap">
 <h2>Selected projects</h2>
@@ -98,6 +103,15 @@ small{font-size:.8rem}
 <div><p>I trained Lightweight GAN for 5,000 steps on 100 Chalk Hill Blue photographs. From 300 generated images, I selected 100 by hand to double the collection. Compare the raw and moving-average samples in the experiment.</p><p class="stack">PyTorch · Lightweight GAN · CUDA · Google Colab</p>
 <div class="links"><a href="https://sharmilapantali.github.io/ButterflyGAN/">View experiment</a><a href="https://github.com/sharmilapantali/ButterflyGAN">GitHub repository</a></div></div></article>
 </div></section>
+<section id="skills" class="wrap">
+<h2>Skills</h2>
+<dl>
+<div><dt>Programming</dt><dd>Python, Java, C++</dd><dd>Data Structures, Algorithms</dd></div>
+<div><dt>Web &amp; cloud</dt><dd>Web Development, Spring Boot</dd><dd>Cloud Computing</dd></div>
+<div><dt>Artificial intelligence</dt><dd>Machine Learning</dd><dd>Prompt Engineering</dd></div>
+
+<div><dt>Interpersonal skills</dt><dd>Communication</dd></div></dl>
+</section>
 <section id="education" class="wrap"><h2>Education &amp; certification</h2>
 <div class="row"><p><b>B.Tech in Artificial Intelligence and Machine Learning</b>Malla Reddy University, Hyderabad · Third year</p><strong>CGPA 8.19</strong></div>
 <div class="row"><p><b>Intermediate · Class XII</b>Sri Chaitanya Junior College</p><strong>821 / 1,000</strong></div>
